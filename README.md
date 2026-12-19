@@ -18,13 +18,16 @@ Power BI · DAX · Data Modeling · Data Storytelling
 ## Dashboard Preview
 
 ### 1. The Problem
-![The Problem](Images/01-the-problem.png)
+<img width="1853" height="903" alt="Screenshot 2026-11-22 141517" src="https://github.com/user-attachments/assets/1c735e23-8e4e-4d44-a552-9b1cf2379b7a" />
+
 
 ### 2. The Causes
-![The Causes](Images/02-the-causes.png)
+<img width="1815" height="801" alt="Screenshot 2026-11-22 141537" src="https://github.com/user-attachments/assets/da6b8d0c-8191-454c-837b-4bf91fd6a469" />
+
 
 ### 3. Recommendations
-![Recommendations](Images/03-recommendations.png)
+<img width="1841" height="827" alt="Screenshot 2026-11-22 141557" src="https://github.com/user-attachments/assets/6bcf0508-db61-4a1a-b0ef-1938ab95db01" />
+
 
 ## Key Insights
 
